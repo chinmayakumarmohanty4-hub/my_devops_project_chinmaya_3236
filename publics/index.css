@@ -1,0 +1,76 @@
+#main-content{
+    min-height: 105vh;
+    background: linear-gradient(to bottom,#5a08f3, #b33076);
+    color: white;
+}
+.btn{
+    border-radius: 20px;
+}
+.btn:hover{
+    border: 3px solid green;
+}
+#welcome-text{
+    margin-left: 150px;
+    margin-top: 70px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 70px;
+}
+#paragraph-block{
+    margin-left: 0px;
+}
+.card{
+    width:18rem;
+    height:105px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.card:hover{
+    width:20rem;
+    box-shadow: green;
+}
+.card-icon {
+    position: absolute;
+    top: 25px;
+    left: 10px;
+    font-size: 40px;
+    color: #6c63ff;
+    z-index: 1;
+}
+.card-text{
+    color: black;
+    font-size: medium;
+    margin-left: 50px;
+}
+.para{
+    color: black;
+    font-size: x-small;
+    margin-left: 52px;
+}
+.footer{
+    background-color:#b33076;
+}
+#about_head{
+    font-family:"Poppins","Space Grotesk";
+    font-size: 100px;
+    text-align: center;
+}
+#about_container_para{
+    display:flex;
+    justify-content: center;
+    width:50%;
+    height:390px;
+    border:1px solid black;
+    margin-bottom: 5px;
+}
+#registration_form{
+   display:flex;
+   flex-direction: column;
+   border:2px solid green;
+   width:50%;
+   height:400px;
+   margin:5px;
+   border-radius: 20px;
+}
+.input-group{
+    width:90%;
+}
